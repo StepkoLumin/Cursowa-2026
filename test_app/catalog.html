@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>Каталог</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#1d2433}
+header{background:#fff;border-bottom:1px solid #e1e6ef;padding:12px 32px;display:flex;align-items:center;gap:16px}
+#logo{width:34px;height:34px;border-radius:9px;background:#2f6bff}.brand{font-weight:bold;font-size:18px}
+nav{display:flex;gap:18px;margin-left:12px}nav a{color:#4a5670;text-decoration:none;font-size:14px}
+#search{margin-left:auto;width:220px;padding:8px 12px;border:1px solid #cfd6e4;border-radius:8px;font-size:14px}
+#cart{background:#2f6bff;color:#fff;border:0;border-radius:8px;padding:9px 16px;font-size:14px}
+main{max-width:1180px;margin:0 auto;padding:22px 24px}
+#title{margin:0 0 4px;font-size:28px}.sub{margin:0 0 14px;color:#667189;font-size:14px}
+.chips{display:flex;gap:8px;margin-bottom:16px}.chip{padding:6px 14px;border-radius:999px;border:1px solid #cfd6e4;background:#fff;font-size:13px}
+#chip-1{background:#2f6bff;color:#fff;border-color:#2f6bff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e1e6ef;border-radius:12px;padding:12px}
+.pic{height:96px;border-radius:8px;margin-bottom:10px}.card h3{margin:0 0 4px;font-size:15px}
+.price{font-weight:bold;margin-bottom:10px}
+.buy{width:100%;padding:8px;border:0;border-radius:8px;background:#e8efff;color:#2f6bff;font-size:13px;font-weight:bold}
+@media(max-width:700px){header{padding:10px 14px}nav,#search{display:none}#cart{margin-left:auto}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px}main{padding:14px}.pic{height:70px}#title{font-size:22px}}
+</style></head><body>
+<header><div id="logo"></div><span class="brand">ShopLine</span>
+<nav><a href="#" id="nav-1">Головна</a><a href="#" id="nav-2">Каталог</a><a href="#" id="nav-3">Акції</a><a href="#" id="nav-4">Доставка</a></nav>
+<input id="search" placeholder="Пошук товарів"><button id="cart">Кошик (2)</button></header>
+<main><h1 id="title">Каталог товарів</h1><p class="sub" id="sub">Знайдено 8 товарів</p>
+<div class="chips"><span class="chip" id="chip-1">Усі</span><span class="chip" id="chip-2">Нове</span><span class="chip" id="chip-3">Знижки</span><span class="chip" id="chip-4">Хіти</span></div>
+<div class="grid">
+<div class="card" id="p1"><div class="pic" style="background:#ffb74d"></div><h3>Рюкзак міський</h3><div class="price">1 290 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p2"><div class="pic" style="background:#64b5f6"></div><h3>Термокружка</h3><div class="price">420 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p3"><div class="pic" style="background:#81c784"></div><h3>Блокнот А5</h3><div class="price">180 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p4"><div class="pic" style="background:#ba68c8"></div><h3>Навушники</h3><div class="price">2 150 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p5"><div class="pic" style="background:#e57373"></div><h3>Пляшка для води</h3><div class="price">310 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p6"><div class="pic" style="background:#4db6ac"></div><h3>Лампа настільна</h3><div class="price">890 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p7"><div class="pic" style="background:#f06292"></div><h3>Чохол для ноутбука</h3><div class="price">650 грн</div><button class="buy">Купити</button></div>
+<div class="card" id="p8"><div class="pic" style="background:#7986cb"></div><h3>Органайзер</h3><div class="price">340 грн</div><button class="buy">Купити</button></div>
+</div></main></body></html>

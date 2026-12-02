@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>Стаття</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fbf8f1;color:#2a2620}
+header{border-bottom:1px solid #e6dfd0;padding:14px 40px;display:flex;align-items:center;gap:14px;font-family:Arial,Helvetica,sans-serif}
+#logo{width:30px;height:30px;border-radius:50%;background:#c2763a}.brand{font-weight:bold;font-size:17px}
+nav{margin-left:auto;display:flex;gap:20px}nav a{color:#6b6253;text-decoration:none;font-size:14px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 24px;display:grid;grid-template-columns:2fr 1fr;gap:40px}
+#title{font-size:34px;line-height:1.2;margin:0 0 8px}#meta{font:13px Arial,sans-serif;color:#8a806e;margin-bottom:16px}
+#lead{font-size:19px;line-height:1.5;color:#4a443a;margin:0 0 14px}
+p{font-size:16px;line-height:1.65;margin:0 0 12px}#h2a{font-size:22px;margin:18px 0 8px}
+#quote{margin:14px 0;padding:8px 18px;border-left:4px solid #c2763a;font-style:italic;color:#5a5245;font-size:17px}
+#img1{height:130px;border-radius:8px;background:linear-gradient(135deg,#e7c9a3,#c2763a)}#caption{font:12px Arial,sans-serif;color:#8a806e;margin:6px 0 14px}
+aside{font-family:Arial,Helvetica,sans-serif}#toc{background:#fff;border:1px solid #e6dfd0;border-radius:10px;padding:14px 16px;margin-bottom:16px}
+#toc h3{margin:0 0 8px;font-size:15px}#toc ol{margin:0;padding-left:18px;font-size:14px;line-height:1.8;color:#4a443a}
+#tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}.tag{background:#f0e6d3;border-radius:999px;padding:4px 12px;font-size:12px}
+#share{width:100%;padding:10px;border:0;border-radius:8px;background:#c2763a;color:#fff;font-size:14px;font-weight:bold}
+@media(max-width:700px){header{padding:10px 14px}nav{display:none}.wrap{grid-template-columns:1fr;padding:16px 14px;gap:10px}#title{font-size:25px}#lead{font-size:16px}}
+</style></head><body>
+<header><div id="logo"></div><span class="brand">Читальня</span><nav><a href="#">Статті</a><a href="#">Автори</a><a href="#">Про нас</a></nav></header>
+<div class="wrap"><article>
+<h1 id="title">Чому інтерфейс «їде» після оновлення</h1>
+<div id="meta">Олена Коваль · 12 жовтня 2026 · 6 хв читання</div>
+<p id="lead">Невеликі зміни в коді часто ламають вигляд сторінки, хоча всі автоматичні тести проходять успішно.</p>
+<p id="par1">Функціональні тести перевіряють, що елемент існує в структурі сторінки. Проте кнопка, яку сховано стилем або зсунуто за межі екрана, залишається на місці, і тест цього не помітить.</p>
+<h2 id="h2a">Що можна перевірити автоматично</h2>
+<p id="par2">Найнадійніше порівнювати знімок екрана з еталоном: так помітно зникнення, зсув, зміну кольору чи розміру шрифту.</p>
+<blockquote id="quote">Інтерфейс сприймають очима, тож і перевіряти його варто очима.</blockquote>
+<div id="img1"></div><div id="caption">Рис. 1. Схема порівняння з еталоном</div>
+<p id="par3">Складність у тому, що різні браузери по-різному згладжують шрифти, і наївне порівняння піксель за пікселем дає хибні тривоги.</p>
+</article><aside>
+<div id="toc"><h3>Зміст</h3><ol><li>Постановка проблеми</li><li>Автоматична перевірка</li><li>Хибні тривоги</li><li>Висновки</li></ol></div>
+<div id="tags"><span class="tag">тестування</span><span class="tag">інтерфейс</span><span class="tag">браузери</span></div>
+<button id="share">Поділитися статтею</button></aside></div></body></html>

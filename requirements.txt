@@ -1,0 +1,9 @@
+playwright
+pytest
+numpy
+opencv-python
+scikit-learn
+scikit-image
+jinja2
+requests
+google-genai

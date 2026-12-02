@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>Панель</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#10192c;color:#e6ebf5;display:flex;min-height:100vh}
+#side{width:200px;background:#0b1222;padding:18px 14px;flex-shrink:0}#logo{width:30px;height:30px;border-radius:8px;background:#26c6a6;margin-bottom:6px}
+.brand{font-weight:bold;margin-bottom:18px;display:block}.item{padding:9px 12px;border-radius:8px;color:#9fb0cf;font-size:14px;margin-bottom:4px}
+#side .on{background:#1b2a48;color:#fff}
+.content{flex:1;padding:18px 24px;min-width:0}.top{display:flex;align-items:center;margin-bottom:14px}
+#title{margin:0;font-size:24px;flex:1}#avatar{width:34px;height:34px;border-radius:50%;background:#ffb74d}
+#promo{display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,#1d4ed8,#7c3aed);border-radius:12px;padding:14px 18px;margin-bottom:14px}
+#promo span{flex:1;font-size:14px}#promo-btn{background:#fff;color:#1d4ed8;border:0;border-radius:8px;padding:8px 14px;font-weight:bold;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+.kpi{background:#18233d;border-radius:12px;padding:12px 14px}.kpi small{color:#9fb0cf;font-size:12px}.kpi b{display:block;font-size:24px;margin-top:4px}
+.row{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}.panel{background:#18233d;border-radius:12px;padding:14px}
+.panel h3{margin:0 0 10px;font-size:15px}#chart{display:flex;align-items:flex-end;gap:10px;height:150px}
+#chart i{flex:1;background:#26c6a6;border-radius:6px 6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td{padding:7px 4px;border-bottom:1px solid #263556}
+.st{border-radius:999px;padding:2px 10px;font-size:12px}.good{background:#14532d;color:#86efac}.warn{background:#713f12;color:#fde68a}
+@media(max-width:700px){#side{display:none}.content{padding:12px}.kpis{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}#title{font-size:20px}}
+</style></head><body>
+<div id="side"><div id="logo"></div><span class="brand">Pulse</span><div class="item on">Огляд</div><div class="item">Продажі</div><div class="item">Клієнти</div><div class="item">Звіти</div></div>
+<div class="content"><div class="top"><h1 id="title">Огляд за тиждень</h1><div id="avatar"></div></div>
+<div id="promo"><span>Нова функція: експорт звітів у PDF уже доступний</span><button id="promo-btn">Спробувати</button></div>
+<div class="kpis"><div class="kpi" id="k1"><small>Виручка</small><b>248 тис.</b></div><div class="kpi" id="k2"><small>Замовлення</small><b>1 842</b></div><div class="kpi" id="k3"><small>Клієнти</small><b>612</b></div><div class="kpi" id="k4"><small>Повернення</small><b>2,4%</b></div></div>
+<div class="row"><div class="panel"><h3>Продажі за днями</h3><div id="chart"><i style="height:55%"></i><i style="height:72%"></i><i style="height:48%"></i><i style="height:90%"></i><i style="height:66%"></i><i style="height:80%"></i><i style="height:60%"></i></div></div>
+<div class="panel" id="table"><h3>Останні замовлення</h3><table><tr><td>№1041</td><td>Іваненко</td><td><span class="st good">оплачено</span></td></tr><tr><td>№1040</td><td>Петренко</td><td><span class="st warn">очікує</span></td></tr><tr><td>№1039</td><td>Шевчук</td><td><span class="st good">оплачено</span></td></tr><tr><td>№1038</td><td>Бондар</td><td><span class="st warn">очікує</span></td></tr></table></div></div>
+</div></body></html>

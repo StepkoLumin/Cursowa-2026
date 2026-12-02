@@ -1,0 +1,16 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+node_modules/
+data/
+data_final/
+reports/
+results/
+*.zip
+*.mp4
+*.mov

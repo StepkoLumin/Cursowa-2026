@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Тестова сторінка</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --navy: #1f2a44; --accent: #d32f2f; --gold: #ffb300; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; font-family: Arial, Helvetica, sans-serif; color: #fff;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(255,179,0,.20), transparent 38%),
+      radial-gradient(circle at 88% 75%, rgba(33,150,243,.28), transparent 45%),
+      linear-gradient(135deg, #141b33 0%, #2a2060 58%, #4a2478 100%);
+  }
+
+  /* ---------- Шапка ---------- */
+  header { padding: 16px 40px; display: flex; align-items: center; gap: 14px;
+           border-bottom: 1px solid rgba(255,255,255,.12); }
+  #logo { width: 40px; height: 40px; background: var(--gold); border-radius: 12px;
+          box-shadow: 0 4px 14px rgba(255,179,0,.45); }
+  .brand { font-size: 20px; font-weight: bold; letter-spacing: .5px; }
+  nav { margin-left: auto; display: flex; align-items: center; gap: 24px; }
+  nav a { color: #b9c3ec; text-decoration: none; font-size: 15px; padding: 6px 0; border-bottom: 2px solid transparent; }
+  nav a.active { color: #fff; border-bottom-color: var(--gold); }
+  #login-btn { padding: 8px 18px; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; color: #fff; }
+
+  /* ---------- Макет ---------- */
+  .layout { max-width: 1120px; margin: 40px auto; padding: 0 24px;
+            display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: start; }
+
+  /* ---------- Ліва колонка ---------- */
+  .badge { display: inline-block; font-size: 13px; font-weight: bold; color: #ffd666;
+           background: rgba(255,179,0,.16); border: 1px solid rgba(255,179,0,.45);
+           padding: 5px 14px; border-radius: 999px; }
+  h2 { font-size: 40px; line-height: 1.15; margin: 18px 0 14px; color: #fff; }
+  .lead { font-size: 17px; line-height: 1.55; color: #cdd5f5; margin: 0 0 26px; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .feature { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+             border-radius: 14px; padding: 18px 16px; }
+  .icon { width: 38px; height: 38px; border-radius: 12px; margin-bottom: 12px; }
+  .i1 { background: linear-gradient(135deg, #66bb6a, #2e7d32); }
+  .i2 { background: linear-gradient(135deg, #42a5f5, #1565c0); }
+  .i3 { background: linear-gradient(135deg, #ba68c8, #6a1b9a); }
+  .feature h3 { font-size: 15px; margin: 0 0 6px; color: #fff; }
+  .feature p { font-size: 13px; color: #b9c3ec; margin: 0; line-height: 1.45; }
+  .stats { display: flex; gap: 34px; margin-top: 30px; }
+  .stat strong { display: block; font-size: 28px; color: var(--gold); }
+  .stat span { font-size: 13px; color: #aab4de; }
+
+  /* ---------- Форма ---------- */
+  .card { background: #fff; color: #222; border-radius: 18px; padding: 30px;
+          border-top: 5px solid var(--gold); box-shadow: 0 24px 60px rgba(0,0,0,.40); }
+  #title { font-size: 28px; margin: 0 0 6px; color: var(--navy); }
+  .subtitle { margin: 0 0 12px; font-size: 14px; color: #667; }
+  label { display: block; margin: 14px 0 6px; font-size: 14px; color: #333; }
+  input[type=text], input[type=email], input[type=password] {
+    width: 100%; padding: 11px 13px; font-size: 16px; border: 1px solid #ccd2de;
+    border-radius: 8px; background: #f8f9fc; }
+  .check { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 14px; color: #444; }
+  #submit { margin-top: 22px; width: 100%; padding: 13px; font-size: 16px; font-weight: bold; color: #fff;
+            background: #d32f2f; border: 0; border-radius: 8px; cursor: pointer;
+            box-shadow: 0 6px 16px rgba(211,47,47,.40); }
+  .hint { margin: 16px 0 0; font-size: 13px; color: #667; text-align: center; }
+
+  footer { text-align: center; font-size: 13px; color: #8f9ac4; padding: 8px 0 24px; }
+
+  /* ---------- Мобільна версія: форма першою, щоб лишалась у кадрі ---------- */
+  @media (max-width: 700px) {
+    header { padding: 12px 16px; }
+    nav { display: none; }
+    .layout { grid-template-columns: 1fr; margin: 20px auto; gap: 28px; }
+    .form-col { order: -1; }
+    h2 { font-size: 28px; }
+    .features { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div id="logo"></div>
+    <span class="brand">TestApp</span>
+    <nav>
+      <a href="#" class="active">Головна</a>
+      <a href="#" id="nav-catalog">Каталог</a>
+      <a href="#">Ціни</a>
+      <a href="#">Контакти</a>
+      <a href="#" id="login-btn">Увійти</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <span class="badge" id="badge">Новинка</span>
+      <h2>Керуйте проєктами швидко та зручно</h2>
+      <p class="lead">Створіть обліковий запис, щоб отримати доступ до панелі керування, звітів і командної роботи.</p>
+
+      <div class="features">
+        <div class="feature" id="card-1">
+          <div class="icon i1"></div>
+          <h3>Швидкий старт</h3>
+          <p>Налаштування займає менше хвилини.</p>
+        </div>
+        <div class="feature" id="card-2">
+          <div class="icon i2"></div>
+          <h3>Безпека</h3>
+          <p>Дані захищені сучасним шифруванням.</p>
+        </div>
+        <div class="feature" id="card-3">
+          <div class="icon i3"></div>
+          <h3>Командна робота</h3>
+          <p>Запрошуйте колег та діліться доступом.</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat" id="stat-1"><strong>12 000</strong><span>користувачів</span></div>
+        <div class="stat"><strong>99.9%</strong><span>доступність</span></div>
+        <div class="stat"><strong>24/7</strong><span>підтримка</span></div>
+      </div>
+    </section>
+
+    <section class="form-col">
+      <div class="card">
+        <h1 id="title">Реєстрація</h1>
+        <p class="subtitle">Це займе лише кілька секунд</p>
+        <label for="name">Ім'я</label>
+        <input id="name" type="text" placeholder="Ваше ім'я">
+        <label for="email">Електронна пошта</label>
+        <input id="email" type="email" placeholder="name@example.com">
+        <label for="password">Пароль</label>
+        <input id="password" type="password" placeholder="••••••••">
+        <div class="check"><input id="agree" type="checkbox" checked><span>Я погоджуюсь з умовами</span></div>
+        <button id="submit">Зареєструватися</button>
+        <p class="hint" id="hint">Вже маєте акаунт? Увійти</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 TestApp. Усі права захищено.</footer>
+</body>
+</html>
